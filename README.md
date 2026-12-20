@@ -12,7 +12,7 @@ Je m'intéresse à la science des données, aux statistiques appliquées et à l
 | Programmation | Python, R, Java |
 | Données | SQL, MySQL, Excel, RStudio |
 | Data science | Orange Data Mining, classification, NLP, régression |
-| Développement web | HTML, CSS, PHP |
+| Développement web | HTML, CSS, PHP, JavaScript |
 | Cognition et conception | OpenSesame, Figma, MCD/MOD |
 | Versionnement | Git, GitHub |
 
@@ -23,7 +23,4 @@ Je m'intéresse à la science des données, aux statistiques appliquées et à l
 - **[Imagerie mentale](https://github.com/myriam-myzr/mental-imagery-study)** — R, Excel et OpenSesame : analyse de 1 090 observations issues d'une étude portant sur 28 participants.
 - **[FOCUS](https://github.com/myriam-myzr/focus-project)** — Figma, UX et modélisation des données : conception fonctionnelle d’un casque intelligent et d’une plateforme étudiante.
 - **[Effet Simon](https://github.com/myriam-myzr/simon-effect-experiment)** — OpenSesame : programmation d'un protocole expérimental, recueil des temps de réponse et validation du feedback sonore.
-
-### Projet en préparation
-
-- **Color Corp** — HTML, CSS, PHP et MySQL : conception d’un site commercial et gestion d’un catalogue de produits.
+- **[ColorCorp](https://github.com/myriam-myzr/colorcorp)** — PHP, HTML, CSS, JavaScript et MySQL : conception d'une boutique e-commerce fictive, panier, commandes et intégration de paiement de test.
