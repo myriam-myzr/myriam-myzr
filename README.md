@@ -8,7 +8,7 @@ Je m'intéresse à la science des données, aux statistiques appliquées et à l
 ## Compétences techniques
 
 | Domaine | Technologies et méthodes |
-| --- | --- |
+|---|---|
 | Programmation | Python, R, Java |
 | Données | SQL, MySQL, Excel, RStudio |
 | Data science | Orange Data Mining, classification, NLP, régression |
@@ -18,11 +18,12 @@ Je m'intéresse à la science des données, aux statistiques appliquées et à l
 
 ## Projets universitaires
 
-- **Analyse socio-économique de la criminalité organisée** — R et SQL : collecte, nettoyage et analyse d’indicateurs de 155 pays en 2017 et 2023.
-- **Data Mining** — Orange : classification supervisée et non supervisée, analyse textuelle d’avis clients et comparaison de modèles.
-- **Imagerie mentale** — R, Excel et OpenSesame : analyse de 1 090 observations issues d’une étude portant sur 28 participants (corrélation de Pearson et modèle linéaire mixte).
+- **[Criminalité organisée et facteurs socio-économiques](https://github.com/myriam-myzr/organized-crime-analysis)** — R, SQL, Python : analyse internationale de données de 2017 et 2023 ; régression multiple et cartographie.
+- **[Data Mining](https://github.com/myriam-myzr/data-mining-classification)** — Orange : classification supervisée, clustering d'avis clients, comparaison et évaluation de modèles.
+- **[Imagerie mentale](https://github.com/myriam-myzr/mental-imagery-study)** — R, Excel et OpenSesame : analyse de 1 090 observations issues d'une étude portant sur 28 participants.
+- **[FOCUS](https://github.com/myriam-myzr/focus-project)** — Figma, UX et modélisation des données : conception fonctionnelle d’un casque intelligent et d’une plateforme étudiante.
+
+### Autres projets en préparation
+
 - **Effet Simon** — OpenSesame : programmation d’un protocole expérimental et recueil des temps de réponse.
 - **Color Corp** — HTML, CSS, PHP et MySQL : conception d’un site commercial et gestion d’un catalogue de produits.
-- **FOCUS** — Figma, UX et modélisation des données : conception fonctionnelle d’un casque intelligent et d’une plateforme web.
-
-*Les dépôts détaillés de ces projets sont en cours de préparation.*
